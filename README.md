@@ -6,6 +6,8 @@
 
 A one-line elevator excuse: 3,900 unthanked trips, one stop between floors, and a single polite demand.
 
+The joke is built like a petty coworker grievance — a counted insult up front, a specific floor pair in the middle, and the manners lesson saved for the last word. `main.py` writes that single line (101 characters) to `/output/entry.txt`.
+
 ## Run it
 
 ```sh
