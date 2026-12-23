@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Nobody has thanked me in 3,900 trips, so I stopped between 6 and 7 until someone in here says please."
+TEXT = "Someone brought fish soup in a paper bag, so we are pausing between floors until it learns consequences."
 
 
 def main():
